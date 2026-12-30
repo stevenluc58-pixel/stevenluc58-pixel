@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 275" width="1200" height="275">
+<title>Steven Luc • Information Technology / Information Systems</title>
+<defs><linearGradient id="bg"><stop stop-color="#06132e"/><stop offset="1" stop-color="#003277"/></linearGradient><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#358aff" opacity=".42"/></pattern></defs>
+<rect width="1200" height="275" rx="16" fill="url(#bg)"/><rect width="1200" height="275" fill="url(#dots)"/>
+<g font-family="Arial, sans-serif" font-weight="700"><text x="45" y="135" font-size="85" fill="white">Steven Luc</text><text x="49" y="188" font-size="29" fill="#73e1ff">Information Technology  /  Information Systems</text></g>
+<g stroke="#51ddff" stroke-width="2.5" stroke-linejoin="round" fill="#061735"><path d="M800 189L927 119L1070 193M927 119V210" fill="none"/><circle cx="927" cy="210" r="5" fill="#68ffff"/>
+<g transform="translate(855 20)"><rect width="145" height="24" rx="5"/><path d="M14 12H63"/><circle cx="126" cy="12" r="3" fill="#54fff3"/></g><g transform="translate(855 45)"><rect width="145" height="24" rx="5"/><path d="M14 12H63"/><circle cx="126" cy="12" r="3" fill="#54fff3"/></g><g transform="translate(855 70)"><rect width="145" height="24" rx="5"/><path d="M14 12H63"/><circle cx="126" cy="12" r="3" fill="#54fff3"/></g>
+<rect x="730" y="142" width="130" height="82" rx="6"/><path d="M730 224H860L879 237H711Z" fill="#1052ac"/><path d="M752 167l14 12-14 12M774 192h22" fill="none"/>
+<path d="M1015 152V220a56 16 0 0 0 112 0V152Z"/><ellipse cx="1071" cy="152" rx="56" ry="16" fill="#135db1"/><path d="M1015 175a56 16 0 0 0 112 0M1015 198a56 16 0 0 0 112 0" fill="none"/></g></svg>
